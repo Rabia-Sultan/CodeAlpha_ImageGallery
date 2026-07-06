@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aperture — Contact Sheet Gallery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <p class="eyebrow">Roll 001 — 24 exposures</p>
+  <h1>Aperture</h1>
+  <p class="sub">A contact sheet of frames from four rolls of film. Filter by subject, or click any frame to step through the full roll.</p>
+</header>
+
+<nav class="filters" id="filters">
+  <button class="filter-btn active" data-filter="all">All</button>
+  <button class="filter-btn" data-filter="nature">Nature</button>
+  <button class="filter-btn" data-filter="architecture">Architecture</button>
+  <button class="filter-btn" data-filter="travel">Travel</button>
+  <button class="filter-btn" data-filter="portrait">Portrait</button>
+  <span class="count" id="count">24 frames</span>
+</nav>
+
+<main class="gallery" id="gallery"></main>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous image">&#8592;</button>
+  <div class="lb-stage">
+    <img id="lbImage" src="" alt="">
+    <div class="lb-caption">
+      <span class="lb-index" id="lbIndex">01 / 24</span>
+      <span class="lb-cat" id="lbCat">Nature</span>
+    </div>
+  </div>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Next image">&#8594;</button>
+  <button class="lb-close" id="lbClose" aria-label="Close viewer">&#10005;</button>
+</div>
+
+<footer>Aperture — contact sheet gallery · use ← / → to navigate, esc to close</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
